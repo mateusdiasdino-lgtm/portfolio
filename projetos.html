@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projetos | Mateus Dias Dino</title>
+<meta name="description" content="Portfólio de Mateus Dias Dino, estudante de Ciência da Computação na CESAR School.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&amp;family=Barlow+Condensed:ital,wght@1,700&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+<span class="logo">Mateus Dias Dino</span>
+<nav aria-label="Principal">
+<ul>
+<li><a href="index.html">Início</a></li>
+<li><a href="sobre.html">Sobre mim</a></li>
+<li><a href="projetos.html" aria-current="page">Projetos</a></li>
+</ul>
+</nav>
+<button type="button" id="tema" aria-label="Alternar tema claro e escuro">Tema</button>
+</header>
+<main>
+<h2>Projetos</h2>
+<div class="filters" role="group" aria-label="Filtrar projetos">
+<button type="button" data-filter="todos" aria-pressed="true">Todos</button>
+<button type="button" data-filter="web" aria-pressed="false">Web</button>
+<button type="button" data-filter="jogo" aria-pressed="false">Jogo</button>
+<button type="button" data-filter="ia" aria-pressed="false">IA</button>
+</div>
+<div class="grid">
+<article class="card" data-tags="web">
+<h3>Bússola de Fluxo Urbano</h3>
+<p>Maquete física em MDF e versão 3D na web sobre o fluxo de pessoas em uma rua do Recife. Projeto em grupo da CESAR School.</p>
+<a href="https://guilhermeabaoliveira.github.io/bussola-fluxo-urbano/atlas-3d/">Ver maquete 3D</a> · <a href="https://github.com/guilhermeabaoliveira/bussola-fluxo-urbano">Ver no GitHub</a>
+</article>
+<article class="card" data-tags="jogo">
+<h3>DEEPER (Parasita: Fuga da Estação)</h3>
+<p>Jogo de ficção científica e suspense em pixel art 8×8, feito no Bitsy, com quatro áreas para escapar de uma estação infestada.</p>
+<a href="https://itch.io/">Ver no itch.io</a>
+</article>
+<article class="card" data-tags="ia">
+<h3>SentinelaLog</h3>
+<p>Projeto em grupo de Fundamentos de Programação com um agente de inteligência artificial.</p>
+<a href="https://github.com/TiagoOEmilio/Agente-ia-fp">Ver no GitHub</a>
+</article>
+</div>
+</main>
+<footer>
+<p>© 2026 Mateus Dias Dino · <a href="mailto:mateusdiasdino@gmail.com">mateusdiasdino@gmail.com</a> · <a href="https://github.com/mateusdiasdino-lgtm">GitHub</a></p>
+</footer>
+</body>
+</html>
